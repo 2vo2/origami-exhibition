@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Цифрова виставка учнівських робіт з орігамі.">
+
+    <title>Origami — цифрова виставка</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gallery.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__content">
+
+            <a href="#" class="logo">
+                <span class="logo__symbol">折</span>
+                <span>Origami</span>
+            </a>
+
+            <nav class="navigation">
+                <a href="#home" class="navigation__link active">Головна</a>
+                <a href="#tour" class="navigation__link">Екскурсія</a>
+                <a href="#gallery" class="navigation__link">Галерея</a>
+                <a href="#about" class="navigation__link">Про виставку</a>
+            </nav>
+
+            <span class="header__edition">DIGITAL EXHIBITION · 2026</span>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="container hero__content">
+
+                <div class="hero__text">
+                    <span class="eyebrow">Мистецтво, народжене з паперу</span>
+
+                    <h1>
+                        У кожному згині<br>
+                        <span>своя історія</span>
+                    </h1>
+
+                    <p class="hero__description">
+                        Запрошуємо до цифрової виставки учнівських робіт
+                        з мистецтва орігамі. Відкрийте для себе світ,
+                        у якому звичайний аркуш паперу перетворюється
+                        на щось особливе.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="#tour" class="button button--primary">
+                            Розпочати екскурсію
+                            <span>↗</span>
+                        </a>
+
+                        <a href="#gallery" class="button button--secondary">
+                            Переглянути галерею
+                        </a>
+                    </div>
+
+                    <div class="hero__note">
+                        <span class="hero__note-line"></span>
+                        <span>Створено з фантазією та терпінням</span>
+                    </div>
+                </div>
+
+                <div class="hero__visual">
+                    <div class="hero__artwork">
+                        <div class="hero__artwork-placeholder">
+                            <span>折り紙</span>
+                            <p>Мистецтво орігамі</p>
+                        </div>
+                    </div>
+
+                    <div class="hero__caption">
+                        <span>01 / 04</span>
+                        <span>Світ паперового мистецтва</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero__vertical-text">
+                THE ART OF PAPER FOLDING
+            </div>
+        </section>
+
+        <section class="intro" id="tour">
+            <div class="container intro__content">
+                <span class="eyebrow">01 — Екскурсія</span>
+                <h2>Відкрийте виставку разом із нашим гідом</h2>
+                <p>
+                    Тут незабаром з'явиться ваш віртуальний екскурсовод,
+                    який познайомить відвідувачів з історіями робіт.
+                </p>
+            </div>
+        </section>
+
+
+        <section class="gallery-section" id="gallery">
+            <div class="container">
+
+                <div class="gallery__header">
+                    <div>
+                        <span class="eyebrow">02 — Колекція</span>
+                        <h2>Галерея робіт</h2>
+                        <p>
+                            Кожна робота — окрема історія,
+                            створена фантазією та терпінням.
+                        </p>
+                    </div>
+
+                    <span class="gallery__count" id="gallery-count">
+                        03 роботи
+                    </span>
+                </div>
+
+                <div class="gallery__filters" id="gallery-filters">
+                    <!-- Фільтри створюються через JavaScript -->
+                </div>
+
+                <div class="gallery__grid" id="gallery-grid">
+                    <!-- Картки робіт створюються через JavaScript -->
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Вікно перегляду роботи -->
+        <div class="modal" id="exhibit-modal" aria-hidden="true">
+            <div class="modal__backdrop" data-close-modal></div>
+
+            <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+                <button class="modal__close" type="button" aria-label="Закрити" data-close-modal>
+                    ×
+                </button>
+
+                <div class="modal__image" id="modal-image"></div>
+
+                <div class="modal__info">
+                    <span class="eyebrow" id="modal-category"></span>
+                    <h2 id="modal-title"></h2>
+                    <p class="modal__author" id="modal-author"></p>
+                    <p class="modal__description" id="modal-description"></p>
+                </div>
+            </div>
+        </div>
+
+
+        <section class="about" id="about">
+            <div class="container intro__content">
+                <span class="eyebrow">03 — Про виставку</span>
+                <h2>Творчість без меж</h2>
+                <p>
+                    Ця виставка присвячена учнівській творчості,
+                    фантазії та мистецтву створення орігамі.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <span>Origami Digital Exhibition</span>
+            <span>Зроблено з любов'ю до творчості</span>
+        </div>
+    </footer>
+
+
+    <script src="data/exhibits.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</body>
+
+</html>
