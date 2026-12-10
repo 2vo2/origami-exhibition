@@ -116,13 +116,19 @@
                 <div class="tour__panel">
 
                     <div class="tour__character">
-
-                        <div class="tour__avatar" id="guideAvatar">
-                            <video id="guideVideo" class="tour__video" playsinline preload="metadata"
-                                poster="assets/images/avatar/guide-idle.png">
-                                Ваш браузер не підтримує відтворення відео.
-                            </video>
+                        <div class="tour__avatar-slot" id="guideAvatarSlot">
+                            <div class="tour__avatar" id="guideAvatar">
+                                <video id="guideVideo" class="tour__video" playsinline preload="metadata"
+                                    poster="assets/images/avatar/guide-idle.png">
+                                    Ваш браузер не підтримує відтворення відео.
+                                </video>
+                                <button class="tour__next-overlay" id="tourNextOverlay" type="button"
+                                    aria-label="Перейти до наступної сцени">
+                                    Наступна сцена →
+                                </button>
+                            </div>
                         </div>
+
 
 
                         <p class="tour__character-caption">

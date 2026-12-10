@@ -9,16 +9,23 @@ const videoElement = document.getElementById("guideVideo");
 const playButton = document.getElementById("tourPlay");
 const previousButton = document.getElementById("tourPrevious");
 const nextButton = document.getElementById("tourNext");
+const nextOverlay = document.getElementById("tourNextOverlay");
+
+const tourSection = document.getElementById("tour");
+const avatarContainer = document.getElementById("guideAvatar");
+
 
 let currentScene = 0;
 
 // Зупиняє поточне відео та повертає його на початок
 function stopVideo() {
-    videoElement.pause();
-    videoElement.currentTime = 0;
+  videoElement.pause();
+  videoElement.currentTime = 0;
 
-    playButton.textContent = "▶ Переглянути";
-    statusElement.textContent = "Готовий до екскурсії";
+  avatarContainer.classList.remove("is-finished");
+
+  playButton.textContent = "▶ Переглянути";
+  statusElement.textContent = "Готовий до екскурсії";
 }
 
 // Оновлює інформацію про поточну сцену
@@ -100,8 +107,12 @@ videoElement.addEventListener("timeupdate", () => {
 });
 
 videoElement.addEventListener("ended", () => {
-    playButton.textContent = "▶ Переглянути";
-    statusElement.textContent = "Розповідь завершена";
+  playButton.textContent = "▶ Переглянути";
+  statusElement.textContent = "Розповідь завершена";
+
+  if (isFloating) {
+    avatarContainer.classList.add("is-finished");
+  }
 });
 
 videoElement.addEventListener("error", () => {
@@ -126,3 +137,58 @@ displayScene();
 
 // Зупиняємо відео при виході зі сторінки
 window.addEventListener("beforeunload", stopVideo);
+
+const avatarSlot = document.getElementById("guideAvatarSlot");
+
+let isFloating = false;
+let scrollFrame = null;
+
+function updateFloatingVideo() {
+  const slotPosition = avatarSlot.getBoundingClientRect();
+
+  // Перевіряємо позицію нерухомого місця аватара,
+  // а не самого відео.
+  const shouldFloat = slotPosition.bottom <= 0;
+
+  if (shouldFloat === isFloating) {
+    return;
+  }
+
+  if (shouldFloat) {
+    // Зберігаємо початкові розміри місця аватара.
+    avatarSlot.style.width = `${slotPosition.width}px`;
+    avatarSlot.style.height = `${slotPosition.height}px`;
+  }
+
+  avatarContainer.classList.toggle("is-floating", shouldFloat);
+  isFloating = shouldFloat;
+
+  if (!shouldFloat) {
+    // Повертаємо початкові розміри.
+    avatarSlot.style.removeProperty("width");
+    avatarSlot.style.removeProperty("height");
+  }
+}
+
+// Обмежуємо кількість перевірок під час прокручування.
+function handleScroll() {
+  if (scrollFrame !== null) {
+    return;
+  }
+
+  scrollFrame = requestAnimationFrame(() => {
+    scrollFrame = null;
+    updateFloatingVideo();
+  });
+}
+
+window.addEventListener("scroll", handleScroll, { passive: true });
+window.addEventListener("resize", updateFloatingVideo);
+
+updateFloatingVideo();
+
+nextOverlay.addEventListener("click", () => {
+  changeScene("next");
+
+  playNarration();
+});
