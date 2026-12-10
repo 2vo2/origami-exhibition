@@ -100,16 +100,78 @@
             </div>
         </section>
 
-        <section class="intro" id="tour">
-            <div class="container intro__content">
-                <span class="eyebrow">01 — Екскурсія</span>
-                <h2>Відкрийте виставку разом із нашим гідом</h2>
-                <p>
-                    Тут незабаром з'явиться ваш віртуальний екскурсовод,
-                    який познайомить відвідувачів з історіями робіт.
-                </p>
+
+        <section class="tour" id="tour">
+            <div class="container">
+
+                <div class="tour__heading">
+                    <span class="eyebrow">01 — Віртуальна екскурсія</span>
+                    <h2>Подорож у світ орігамі</h2>
+                    <p>
+                        Познайомтеся з мистецтвом складання паперу
+                        разом із нашим віртуальним екскурсоводом.
+                    </p>
+                </div>
+
+                <div class="tour__panel">
+
+                    <div class="tour__character">
+                        <div class="tour__avatar" id="guideAvatar">
+                            <img src="assets/images/avatar/guide-idle.png" alt="Ваш віртуальний екскурсовод"
+                                class="tour__avatar-image">
+                        </div>
+
+                        <p class="tour__character-caption">
+                            Ваш віртуальний екскурсовод Єгор
+                        </p>
+                    </div>
+
+                    <div class="tour__content">
+
+                        <div class="tour__scene-info">
+                            <span id="tourSceneNumber">СЦЕНА 01 / 04</span>
+                            <span class="tour__status" id="tourStatus">
+                                Готовий до екскурсії
+                            </span>
+                        </div>
+
+                        <h3 id="tourTitle">Ласкаво просимо!</h3>
+
+                        <p class="tour__text" id="tourText">
+                            Вітаю вас на нашій виставці орігамі!
+                        </p>
+
+                        <div class="tour__progress">
+                            <div class="tour__progress-track">
+                                <div class="tour__progress-bar" id="tourProgress"></div>
+                            </div>
+                        </div>
+
+                        <div class="tour__controls">
+
+                            <button class="tour__button tour__button--secondary" id="tourPrevious" type="button">
+                                ← Назад
+                            </button>
+
+                            <button class="tour__button tour__button--primary" id="tourPlay" type="button">
+                                ▶ Слухати
+                            </button>
+
+                            <button class="tour__button tour__button--secondary" id="tourNext" type="button">
+                                Далі →
+                            </button>
+
+                        </div>
+
+                        <p class="tour__hint">
+                            Ви можете слухати розповідь або читати її самостійно.
+                        </p>
+
+                    </div>
+                </div>
             </div>
         </section>
+
 
 
         <section class="gallery-section" id="gallery">
@@ -182,7 +244,8 @@
         </div>
     </footer>
 
-
+    <script src="data/tour.js"></script>
+    <script src="js/tour.js"></script>
     <script src="data/exhibits.js"></script>
     <script src="js/gallery.js"></script>
 </body>
