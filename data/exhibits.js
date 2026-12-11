@@ -25,20 +25,20 @@ window.exhibits = [
     // },
     {
         id: 4,
-        title: "-",
+        title: "Кролик",
         author: "Демонстраційна робота",
         description: "-",
-        image: "",
+        image: "assets/images/exhibits/victoria/victoria_01.jpg",
         category: "Вікторія"
     },
-    // {
-    //     id: 5,
-    //     title: "Паперовий метелик",
-    //     author: "Демонстраційна робота",
-    //     description: "Витончена фігура метелика, створена за допомогою згинів паперу.",
-    //     image: "",
-    //     category: "Вікторія"
-    // },
+    {
+        id: 5,
+        title: "Свинка",
+        author: "Демонстраційна робота",
+        description: "-",
+        image: "assets/images/exhibits/victoria/victoria_02.jpg",
+        category: "Вікторія"
+    },
     // {
     //     id: 6,
     //     title: "Кольоровий настрій",
