@@ -123,7 +123,7 @@ window.exhibits = [
         id: 10,
         title: "Летюча миша",
         author: "Демонстраційна робота",
-        description: "складати було трохи складно, але результат вийшов гарний.",
+        description: "Cкладати було трохи складно, але результат вийшов гарний.",
         image: "assets/images/exhibits/mariya/mariya_02.png",
         category: "Марія"
     },
