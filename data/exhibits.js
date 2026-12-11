@@ -51,26 +51,66 @@ window.exhibits = [
         id: 7,
         title: "Бантик",
         author: "Демонстраційна робота",
-        description: "В мене бантик",
+        description: "Було легко та цікаво. Мені сподобалося, як він вийшов.",
         image: "assets/images/exhibits/kateryna/kateryna_01.jpg",
         category: "Катерина"
     },
-    // {
-    //     id: 8,
-    //     title: "Маленький дракон",
-    //     author: "Демонстраційна робота",
-    //     description: "Фантазійна фігура дракона, створена з одного аркуша паперу.",
-    //     image: "",
-    //     category: "Катерина"
-    // },
-    // {
-    //     id: 9,
-    //     title: "Геометричний світ",
-    //     author: "Демонстраційна робота",
-    //     description: "Композиція з геометричних форм, що демонструє красу симетрії.",
-    //     image: "",
-    //     category: "Катерина"
-    // },
+    {
+        id: 8,
+        title: "Краб",
+        author: "Демонстраційна робота",
+        description: "Складати було легко, і мені сподобалося робити цю фігурку.",
+        image: "assets/images/exhibits/kateryna/kateryna_02.jpg",
+        category: "Катерина"
+    },
+    {
+        id: 9,
+        title: "Божа корівка",
+        author: "Демонстраційна робота",
+        description: "Було цікаво складати, але деякі моменти були непростими.",
+        image: "assets/images/exhibits/kateryna/kateryna_03.jpg",
+        category: "Катерина"
+    },
+    {
+        id: 9,
+        title: "Дельфін",
+        author: "Демонстраційна робота",
+        description: "Було цікаво складати, деякі моменти були складними, але мені сподобалося.",
+        image: "assets/images/exhibits/kateryna/kateryna_04.jpg",
+        category: "Катерина"
+    },
+    {
+        id: 9,
+        title: "Зірка",
+        author: "Демонстраційна робота",
+        description: "Складати було важко, потрібно було бути уважною. Але результат мені сподобався. ",
+        image: "assets/images/exhibits/kateryna/kateryna_05.jpg",
+        category: "Катерина"
+    },
+    {
+        id: 9,
+        title: "Динозавр",
+        author: "Демонстраційна робота",
+        description: "Складати було трохи важко, але мені сподобалося.",
+        image: "assets/images/exhibits/kateryna/kateryna_06.jpg",
+        category: "Катерина"
+    },
+    {
+        id: 9,
+        title: "Лебідь",
+        author: "Демонстраційна робота",
+        description: "Складати було досить важко, але вийшло дуже гарно.",
+        image: "assets/images/exhibits/kateryna/kateryna_07.jpg",
+        category: "Катерина"
+    },
+    {
+        id: 9,
+        title: "Ялинка",
+        author: "Демонстраційна робота",
+        description: "Складати було не дуже важко, мені сподобався процес і готова фігурка.",
+        image: "assets/images/exhibits/kateryna/kateryna_08.jpg",
+        category: "Катерина"
+    },
     {
         id: 10,
         title: "Мухомор / гриб",
