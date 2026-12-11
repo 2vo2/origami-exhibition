@@ -115,15 +115,15 @@ window.exhibits = [
         id: 10,
         title: "Мухомор / гриб",
         author: "Демонстраційна робота",
-        description: "",
+        description: "Складати було легко, цікаво було розфарбовувати капелюшок.",
         image: "assets/images/exhibits/mariya/mariya_01.png",
         category: "Марія"
     },
     {
         id: 10,
-        title: "Сердечко",
+        title: "Летюча миша",
         author: "Демонстраційна робота",
-        description: "",
+        description: "складати було трохи складно, але результат вийшов гарний.",
         image: "assets/images/exhibits/mariya/mariya_02.png",
         category: "Марія"
     },
@@ -131,7 +131,7 @@ window.exhibits = [
         id: 10,
         title: "Лисичка",
         author: "Демонстраційна робота",
-        description: "",
+        description: "Складати було середньо, сподобалося робити вушка та мордочку.",
         image: "assets/images/exhibits/mariya/mariya_03.png",
         category: "Марія"
     },
@@ -139,7 +139,7 @@ window.exhibits = [
         id: 10,
         title: "Ялинка",
         author: "Демонстраційна робота",
-        description: "",
+        description: "Складати було середньо, сподобалося створювати її форму.",
         image: "assets/images/exhibits/mariya/mariya_04.png",
         category: "Марія"
     },
@@ -147,31 +147,31 @@ window.exhibits = [
         id: 10,
         title: "Сніжинка",
         author: "Демонстраційна робота",
-        description: "",
+        description: "Складати було середньо, потрібно було робити акуратні згини.",
         image: "assets/images/exhibits/mariya/mariya_05.png",
         category: "Марія"
     },
     {
         id: 10,
-        title: "Маленька фігурка в зелену клітинку",
+        title: "Змійка",
         author: "Демонстраційна робота",
-        description: "",
+        description: "Складати було середньо, було цікаво робити її довге тіло.",
         image: "assets/images/exhibits/mariya/mariya_06.png",
         category: "Марія"
     },
     {
         id: 10,
-        title: "Птах",
+        title: "Лебідь",
         author: "Демонстраційна робота",
-        description: "",
+        description: "Складати було трохи складно, потрібно було уважно робити згини.",
         image: "assets/images/exhibits/mariya/mariya_07.png",
         category: "Марія"
     },
     {
         id: 10,
-        title: "Мордочка кота",
+        title: "Котик",
         author: "Демонстраційна робота",
-        description: "",
+        description: "Складати було легко, найбільше сподобалося малювати мордочку.",
         image: "assets/images/exhibits/mariya/mariya_08.png",
         category: "Марія"
     },
@@ -179,7 +179,7 @@ window.exhibits = [
         id: 11,
         title: "Поросятко",
         author: "Демонстраційна робота",
-        description: "",
+        description: "Складати було середньо, було цікаво робити вушка та п'ятачок.",
         image: "assets/images/exhibits/mariya/mariya_09.png",
         category: "Марія"
     },
@@ -187,13 +187,13 @@ window.exhibits = [
         id: 12,
         title: "Ковпак",
         author: "Демонстраційна робота",
-        description: "",
+        description: "Складати було легко, вийшла гарна паперова шапка.",
         image: "assets/images/exhibits/mariya/mariya_10.png",
         category: "Марія"
     },
     {
         id: 12,
-        title: "Всі роботи",
+        title: "Усі роботи",
         author: "Демонстраційна робота",
         description: "",
         image: "assets/images/exhibits/mariya/mariya_all.png",
