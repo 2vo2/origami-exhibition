@@ -1,20 +1,20 @@
 window.exhibits = [
     {
         id: 1,
-        title: "-",
+        title: "Черепаха",
         author: "Демонстраційна робота",
         description: "-",
-        image: "",
+        image: "assets/images/exhibits/ivan/ivan_01.jpg",
         category: "Іван"
     },
-    // {
-    //     id: 2,
-    //     title: "Мистецтво геометрії",
-    //     author: "Демонстраційна робота",
-    //     description: "Приклад того, як простий аркуш паперу може перетворитися на цікаву композицію.",
-    //     image: "",
-    //     category: "Іван"
-    // },
+    {
+        id: 2,
+        title: "Метелик",
+        author: "Демонстраційна робота",
+        description: "-",
+        image: "assets/images/exhibits/ivan/ivan_02.jpg",
+        category: "Іван"
+    },
     // {
     //     id: 3,
     //     title: "Паперова фантазія",
